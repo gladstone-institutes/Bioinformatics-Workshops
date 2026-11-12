@@ -3,7 +3,7 @@ title: "Intro to CoreHPC"
 subtitle: "Part 1"
 author: "Natalie Gill"
 institute: "Gladstone Bioinformatics Core"
-date: "September 10, 2026"
+date: "November 12, 2026"
 date-format: MMMM DD, YYYY
 format:
   revealjs:
@@ -523,19 +523,7 @@ You need to download a container image. Which node do you do it on?
 
 ## Upcoming Data Science Training Program Workshops {.smaller}
 
-**Introduction to Machine Learning**  
-September 24, 2026 1:00-5:00pm PDT  
-
-**Introduction to RNA-Seq Analysis**  
-September 28-September 29, 2026 9:00am-3:00pm PDT  
-
-**AI Fluency for Biologists**  
-October 5-October 6, 2026 1:00-4:00pm PDT  
-
-**Single Cell RNA-Seq Analysis Using R**  
-October 12-October 13, 2026 9:30am-3:30pm PDT  
-
-**Introduction to Pathway Analysis**  
-October 15, 2026 1:00-4:00pm PDT  
+**Introduction to Deep Learning**  
+December 7-December 8, 2026 1:00-3:00pm PST  
 
 *Register at <https://gladstone.org/events?series=189>*
